@@ -1,0 +1,8 @@
+
+{
+  "name": "VoxAudit AI",
+  "description": "A high-precision forensic tool to detect AI-generated voice deepfakes across Tamil, English, Hindi, Malayalam, and Telugu using Gemini's advanced audio analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
